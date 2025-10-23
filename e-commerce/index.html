@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHONE-MARKET</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel= "stylesheet" href= "https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css" >
+</head>
+<body>
+
+<header class="header">
+    <div class="header-top">
+        <div class="header-top_container">
+            <ul class="header-top_items">
+                <li class="header-top_item"><a href="">Contact</a></li>
+                <li class="header-top_item"><a href="">Support</a></li>
+                <li class="header-top_item"><a href="">Commentaire</a></li>
+            </ul>
+                <ul class="header-top_items">
+                    <li class="header-top_item"> <i class="las la-phone"></i> <span>+2250575953490</span></li>
+                    <li class="header-top_item"> <i class="las la-envelope"></i> <span>Phone_shop13@email.com</span></li>
+                </ul>
+        </div>
+    </div>
+
+
+    <div class="nav">
+        <div class="nav_container">
+            <div class="nav__items">
+                <div class="nav__item-logo">
+                 <img src="i6.png" alt="">   
+                </div>
+                <ul class="nav__items-lists">
+                    <li class="nav__items-list"><a href="">Acceuil</a></li>
+                    <li class="nav__items-list"><a href="produit.html"><span>Produit</span> </a>
+                    
+                </li>
+                    <li class="nav__items-list"><a href="">Blog</a></li>
+                </ul>
+            </div>
+            <div class="nav__icons">
+                <input type="text" id="search" placeholder="Rechercher..." onkeyup="filtrerProduits()">
+                <button> 
+                    <i class="las la-sign-in-alt"></i>
+                    <a href="commmm.html"><span>Connexion</span></a>
+                </button>
+                <button class="nav__icon-hear">
+                    &#9825; <span class="nav__icon-hear-n">4</span>
+                </button>
+                <button id="search-btn">
+                   <a href="panier.html"><i class="las la-shopping-cart"></i><span class="cart-Count">0</span></a>
+                </button>
+                <button>
+                    <i class="las la-search"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</header> 
+
+
+<main>
+    <div class="butn">
+        <a href=""><h1><i class="las la-arrow-circle-up"></i></h1></a>
+    </div>
+    <section class="banner">
+        <div class="banner__bg-color">
+            <div class="banner__items">
+                <div class="banner__items-n">
+                    <span>01</span>
+                </div>
+                <div class="banner__items-accroche"><span>Tendance 2025</span></div>
+                <div class="banner__items-title"><span>Collection</span>
+                    <span>Spring</span></div>
+                    <div class="banner__items-accroche2"><span>30% de reduction</span></div>
+                    <div class="banner__items-button"><button class="banner__items-btn">Acheter</button></div>
+            </div>
+            <div class="banner__image"><img src="i3.gif" alt=""></div>
+        </div>
+    </section>
+    <section class="bagde">
+        <ul class="badge__items">
+            <li class="badge__item">
+                <i class="las la-truck"></i>
+                <div class="badge__item-text">
+                    <h4>Livraison gratuite</h4>
+                    <span>Pour les achats de plus de 10000 FCFA</span>
+                </div>
+            </li>
+            <li class="badge__item">
+                <i class="las la-truck"></i>
+                <div class="badge__item-text">
+                    <h4>Paiement securisé</h4>
+                    <span>Avec les moyens les plus populaire</span>
+                </div>
+            </li>
+            <li class="badge__item">
+                <i class="las la-handshake"></i>
+                <div class="badge__item-text">
+                    <h4>14 jours de retour</h4>
+                    <span>Retour garantie</span>
+                </div>
+            </li>
+            <li class="badge__item">
+                <i class="las la-headphones"></i>
+                <div class="badge__item-text">
+                    <h4>Asistance 24h/24</h4>
+                    <span>Disponible 24h/24</span>
+                </div>
+            </li>
+        </ul>
+    </section>
+    <section class="banner__ba">
+        <div class="banner__bai1">
+            <img src="i4.png" alt="tad">
+        </div>
+        <div class="banner__bai2">
+            <img src="i7.gif" alt="code">
+        </div>
+    </section>
+    <section class="section">
+        <div class="section_sar">
+            <h3>Nouvelle Arrivage</h3>
+            <p>Decouvrez nos nouvelle arrivage</p>
+        </div>
+    
+        <div class="section_daz">
+             <div class="produit" data-nom="Samsung S24 Ultra">
+        <div class="section_img">
+          <img src="S24 Ultra.avif" alt="Samsung S24 Ultra">
+          <span>-20%</span>
+        </div>
+  <div class="res_1__ear"> 
+      <div class="res_1__ear1">
+          <div class="">
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+           <i class="las la-star"></i> 
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+          </div>
+         <span class="spo">Commentaires(42)</span>
+      </div>
+         <h4 class="spo1">Samsung S24 Ultra</h4>
+           <p><span class="spo2"  style="text-decoration: line-through; color: gray;">5205200</span>
+          <strong class="spo2" style="color: red;">192000 FCFA</strong></p>
+           <button id="ajouter" data-id="<?= $product['id'] ?>" onclick="ajouterAuPanier('Samsung S24 Ultra', 192000)" >
+            Ajouter</button>
+           <div id="panier"></div>
+      </div>
+  </div> 
+   
+<div class="produit" data-nom="Tecno Phantom">
+    <div class="section_img">
+      <img src="Phantom.webp" alt="Tecno Phantom">
+      <span>-70%</span>
+    </div>
+<div class="res_1__ear"> 
+  <div class="res_1__ear1">
+      <div class="">
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+      </div>
+     <span class="spo">Commentaires(74)</span>
+  </div>
+<h4 class="spo1">Tecno Phantom</h4>
+        <p><span class="spo2"  style="text-decoration: line-through; color: gray;">7340000</span>
+          <strong class="spo2" style="color: red;">4900000 FCFA</strong></p>
+           <button id="ajouter" data-id="id"  onclick="ajouterAuPanier('Tecno Phantom', 4900000)">Ajouter</button>
+         
+  </div>
+</div>
+ <div class="produit" data-nom="Tecno Canon 40 pro">
+        <div class="section_img">
+          <img src="canon 40 pro.webp" alt="Tecno canon 40 pro">
+          <span>-20%</span>
+        </div>
+  <div class="res_1__ear"> 
+      <div class="res_1__ear1">
+          <div class="">
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+           <i class="las la-star"></i> 
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+          </div>
+         <span class="spo">Commentaires(42)</span>
+      </div>
+         <h4 class="spo1"> Tecno Canon 40 pro</h4>
+           <p><span class="spo2"  style="text-decoration: line-through; color: gray;">505200</span>
+          <strong class="spo2" style="color: red;">400000 FCFA</strong></p>
+           <button id="ajouter" onclick="ajouterAuPanier('Tecno Canon 40 pro', 400000)">Ajouter</button>
+           
+      </div>
+  </div>
+   <div class="produit" data-nom="iPhone-16 Rose">
+        <div class="section_img">
+          <img src="Apple-iPhone-16-6-1-5G-128-Go-Double-SIM-Rose.jpg" alt="iPhone-16 Rose">
+          <span>-20%</span>
+        </div>
+  <div class="res_1__ear"> 
+      <div class="res_1__ear1">
+          <div class="">
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+           <i class="las la-star"></i> 
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+          </div>
+         <span class="spo">Commentaires(42)</span>
+      </div>
+         <h4 class="spo1">iPhone-16 Rose</h4>
+           <p><span class="spo2"  style="text-decoration: line-through; color: gray;">505200</span>
+          <strong class="spo2" style="color: red;">400000 FCFA</strong></p>
+           <button id="ajouter" onclick="ajouterAuPanier('iPhone-16 Rose', 400000)">Ajouter</button>
+          
+      </div>
+  </div>
+  <div class="produit" data-nom="IPhone_16">
+    <div class="section_img">
+      <img src="i1.jpeg" alt="IPhone_16">
+      <span>-60%</span>
+    </div>
+<div class="res_1__ear"> 
+  <div class="res_1__ear1">
+      <div class="">
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+      </div>
+     <span class="spo">Commentaires(25)</span>
+  </div>
+<h4 class="spo1">IPhone_16</h4>
+                <p><span class="spo2"  style="text-decoration: line-through; color: gray;">7840000</span>
+          <strong class="spo2" style="color: red;">5200000 FCFA</strong></p>
+           <button id="ajouter" onclick="ajouterAuPanier('IPhone_16', 5200000)">Ajouter</button>
+          
+  </div>
+</div>
+ <div class="produit" data-nom="pova 8">
+        <div class="section_img">
+          <img src="pova 8.webp" alt="pova 8">
+          <span>-20%</span>
+        </div>
+  <div class="res_1__ear"> 
+      <div class="res_1__ear1">
+          <div class="">
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+           <i class="las la-star"></i> 
+           <i class="las la-star"></i>
+           <i class="las la-star"></i>
+          </div>
+         <span class="spo">Commentaires(42)</span>
+      </div>
+         <h4 class="spo1">pova 8</h4>
+           <p><span class="spo2"  style="text-decoration: line-through; color: gray;">5205200</span>
+          <strong class="spo2" style="color: red;">192000 FCFA</strong></p>
+           <button id="ajouter" onclick="ajouterAuPanier('pova 8', 192000)">Ajouter</button>
+         
+      </div>
+  </div> 
+   <div class="produit" data-nom="Redmi 13 pro">
+    <div class="section_img">
+      <img src="Redmi 13 pro.webp" alt="Redmi 13 pro">
+      <span>-60%</span>
+    </div>
+<div class="res_1__ear"> 
+  <div class="res_1__ear1">
+      <div class="">
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+      </div>
+     <span class="spo">Commentaires(84)</span>
+  </div>
+<h4 class="spo1">Redmi 13 pro</h4>
+<p><span class="spo2"  style="text-decoration: line-through; color: gray;">7205200</span>
+          <strong class="spo2" style="color: red;">3400000 FCFA</strong></p>
+           <button id="ajouter" onclick="ajouterAuPanier('Redmi 13 pro', 3400000)">Ajouter</button>
+          
+    </div>
+</div>
+<div class="produit" data-nom="Redmi A5">
+    <div class="section_img">
+      <img src="Redmi A5.webp" alt="Redmi A5">
+      <span>-60%</span>
+    </div>
+<div class="res_1__ear"> 
+  <div class="res_1__ear1">
+      <div class="">
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+       <i class="las la-star"></i>
+      </div>
+     <span class="spo">Commentaires(25)</span>
+  </div>
+<h4 class="spo1">Redmi A5</h4>
+                <p><span class="spo2"  style="text-decoration: line-through; color: gray;">7840000</span>
+          <strong class="spo2" style="color: red;">5200000 FCFA</strong></p>
+           <button id="ajouter" onclick="ajouterAuPanier('Redmi A5', 5200000)">Ajouter</button>
+          
+  </div>
+</div>
+
+        </div>
+    </section>
+    <section class="section__ban4">
+        <div class="section__ban4-infos">
+            <div class="section__ban4-infos__els">
+                <i class="las la-envelope"></i>
+                <h3>Obtenez <br>
+                    20% de reduction
+                </h3>
+                <p>Rejoindre notre newsletter</p>
+                <div class="section__ban4-infos__input">
+                    <input type="text" placeholder="votre adresse email"/>
+                    <input type="submit"/>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section__b6">
+        <div class="section__b6_text">
+            <h4>Expedition rapide</h4>
+            <p>Plus de 600 produits pret à être Expdié pour vous</p>
+            <button>Acheter Maintenant</button>
+        </div>
+    </section>
+    <section class="section_temoig">
+        <div class="banner__items-acc">
+            <h3>Temoignages</h3>
+            <p>Decovrez ce que disent nos clients</p>
+        </div>
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide">
+                   <div class="slide__star">
+                      <i class="las la-star"></i>
+                      <i class="las la-star"></i>
+                      <i class="las la-star"></i>
+                      <i class="las la-star"></i>
+                      <i class="las la-star"></i>
+                    </div>
+                  
+                 <p class="slide__text">Microsoft Visual Studio 2010 Express Keys
+                  Microsoft Visual Basic 2010 Express Key:
+                 2KQT8-HV27P-GTTV9-2WBVV-M7X96</p>
+                   <div class="slide__name">
+                    <span><i class="las la-arrow-right"></i></span>
+                    <h3>Richard</h3>
+                   </div>
+                </div>
+                <div class="slide">
+                    <div class="slide__star">
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                     </div>
+                   
+                  <p class="slide__text">Microsoft Visual Studio 2010 Express Keys
+                   Microsoft Visual Basic 2010 Express Key:
+                  2KQT8-HV27P-GTTV9-2WBVV-M7X96</p>
+                    <div class="slide__name">
+                     <span><i class="las la-arrow-right"></i></span>
+                     <h3>Richard</h3>
+                    </div>
+                 </div>
+                 <div class="slide">
+                    <div class="slide__star">
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                     </div>
+                   
+                  <p class="slide__text">Microsoft Visual Studio 2010 Express Keys
+                   Microsoft Visual Basic 2010 Express Key:
+                  2KQT8-HV27P-GTTV9-2WBVV-M7X96</p>
+                    <div class="slide__name">
+                     <span><i class="las la-arrow-right"></i></span>
+                     <h3>Richard</h3>
+                    </div>
+                 </div>
+                 <div class="slide">
+                    <div class="slide__star">
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                     </div>
+                   
+                  <p class="slide__text">Microsoft Visual Studio 2010 Express Keys
+                   Microsoft Visual Basic 2010 Express Key:
+                  2KQT8-HV27P-GTTV9-2WBVV-M7X96</p>
+                    <div class="slide__name">
+                     <span><i class="las la-arrow-right"></i></span>
+                     <h3>Richard</h3>
+                    </div>
+                 </div>
+                 <div class="slide">
+                    <div class="slide__star">
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                     </div>
+                   
+                  <p class="slide__text">Microsoft Visual Studio 2010 Express Keys
+                   Microsoft Visual Basic 2010 Express Key:
+                  2KQT8-HV27P-GTTV9-2WBVV-M7X96</p>
+                    <div class="slide__name">
+                     <span><i class="las la-arrow-right"></i></span>
+                     <h3>Richard</h3>
+                    </div>
+                 </div> 
+                 <div class="slide">
+                    <div class="slide__star">
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                     </div>
+                   
+                  <p class="slide__text">Microsoft Visual Studio 2010 Express Keys
+                   Microsoft Visual Basic 2010 Express Key:
+                  2KQT8-HV27P-GTTV9-2WBVV-M7X96</p>
+                    <div class="slide__name">
+                     <span><i class="las la-arrow-right"></i></span>
+                     <h3>Richard</h3>
+                    </div>
+                 </div> 
+                 <div class="slide">
+                    <div class="slide__star">
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                       <i class="las la-star"></i>
+                     </div>
+                   
+                  <p class="slide__text">Microsoft Visual Studio 2010 Express Keys
+                   Microsoft Visual Basic 2010 Express Key:
+                  2KQT8-HV27P-GTTV9-2WBVV-M7X96</p>
+                    <div class="slide__name">
+                     <span><i class="las la-arrow-right"></i></span>
+                     <h3>Richard</h3>
+                    </div>
+                 </div>
+            </div>
+            <div class="sider-dots">
+                <div class="dot"></div>
+            </div>
+        </div>
+    </section>
+</main>
+
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>A propos</h3>
+            <ul>
+                <li>Notre histoire</li>
+                <li>Nos magasins</li>
+                <li>Recrutement</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Aide</h3>
+            <ul>
+                <li>FAQ</li>
+                <li>Livraison</li>
+                <li>Retour</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <ul>
+                <li>Phone_shop13@email.com</li>
+                <li>+2250171839833</li>
+                <li>achat en ligne</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Reseaux sociaux</h3>
+            <div class="social-icons">
+                <div style="font-size: 24px; display: flex; justify-content: center; gap: 20px;">
+                    <a href="https://www.facebook.con/" target="_blank" style="color: #3b5998;">
+                        <i class="lab la-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.con/" target="_blank" style="color: #983b4f;">
+                        <i class="lab la-instagram"></i>
+                    </a>
+                    <a href="https://www.whatsapp.con/" target="_blank" style="color: #2ea552;">
+                        <i class="lab la-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="copy">
+        <p>&copy;2025 phone_Market - Projet en cours</p>
+    </div>
+</footer>
+
+
+    <script src="java.js"></script>
+</body>
+</html>

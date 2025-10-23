@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel= "stylesheet" href= "https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css" >
+</head>
+<body>
+        <header class="header">
+    <div class="header-top">
+        <div class="header-top_container">
+            <ul class="header-top_items">
+                <li class="header-top_item"><a href="">Contact</a></li>
+                <li class="header-top_item"><a href="">Support</a></li>
+                <li class="header-top_item"><a href="">Commentaire</a></li>
+            </ul>
+                <ul class="header-top_items">
+                    <li class="header-top_item"> <i class="las la-phone"></i> <span>+2250575953490</span></li>
+                    <li class="header-top_item"> <i class="las la-envelope"></i> <span>Phone_shop13@email.com</span></li>
+                </ul>
+        </div>
+    </div>   
+
+
+    <div class="nav">
+        <div class="nav_container">
+            <div class="nav__items">
+                <div class="nav__item-logo">
+                 <img src="i6.png" alt="">   
+                </div>
+                <ul class="nav__items-lists">
+                    <li class="nav__items-list"><a href="index.html">Acceuil</a></li>
+                    <li class="nav__items-list"><a href="produit.html"><span>Produit</span> </a>
+                    
+                </li>
+                    <li class="nav__items-list"><a href="">Blog</a></li>
+                </ul>
+            </div>
+            <div class="nav__icons">
+                <input type="text" id="search" placeholder="Recherche..." onkeyup="filtrerProduits()"/>
+                <button>
+                    <i class="las la-sign-in-alt"></i>
+                    <a href="commmm.html"><span>Connexion</span></a>
+                </button>
+                <button class="nav__icon-hear">
+                    &#9825; <span class="nav__icon-hear-n">2</span>
+                </button>
+                <button>
+                    <a href="panier.html"><i class="las la-shopping-cart"></i></a>
+                </button>
+                <button>
+                    <i class="las la-search"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+    <main>
+        <div class="neumorphic neumorphic-card">
+        <form action="" onsubmit="return validerCommande()">
+                        <h1>A remplir SVP</h1>
+                <input type="name"  class="neumorphic neumorphic-input" placeholder="Nom" required>
+
+                <input type="text"  class="neumorphic neumorphic-input" placeholder="Prenom" required>
+
+                <input type="email"  class="neumorphic neumorphic-input" placeholder="Email" required>
+
+                <input type="tel"  class="neumorphic neumorphic-input" placeholder="Numero" maxlength="10" required>
+            
+            
+                    <div>
+                     <h3><i class="las la-map-marker">Lieu de retrait </i></h3>
+                    </div>
+                 <select class="neumorphic neumorphic-input" required>
+                    <option value=""></option>
+                    <option value="">Cocody</option>
+                    <option value="">Bouaké</option>
+                    <option value="">San-pedro</option>
+                    <option value="">Divo</option>
+                    <option value="">Yamoussokro</option>
+                    <option value="">Korogo</option>
+                    <option value="">Man</option>
+                 </select>
+            
+           
+                       <h3><i class="las la-money-check-alt">Paiement</i></h3>
+ 
+                 <select class="neumorphic neumorphic-input" required>
+                    <option value=""></option>
+                    <option value="">MTN money</option>
+                    <option value="">MOOV money</option>
+                    <option value="">ORANGE money</option>
+                    <option value="">WAVE</option>
+                    <option value="">Payer cash</option>
+
+                 </select>
+            <button class="neumorphic neumorphic-button">Valider</button>
+        </form>
+        </div>
+    </main>
+
+    <footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>A propos</h3>
+            <ul>
+                <li>Notre histoire</li>
+                <li>Nos magasins</li>
+                <li>Recrutement</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Aide</h3>
+            <ul>
+                <li>FAQ</li>
+                <li>Livraison</li>
+                <li>Retour</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <ul>
+                <li>Phone_shop13@email.com</li>
+                <li>+2250171839833</li>
+                <li>achat en ligne</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Reseaux sociaux</h3>
+            <div class="social-icons">
+                <div style="font-size: 24px; display: flex; justify-content: center; gap: 20px;">
+                    <a href="https://www.facebook.con/" target="_blank" style="color: #3b5998;">
+                        <i class="lab la-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.con/" target="_blank" style="color: #983b4f;">
+                        <i class="lab la-instagram"></i>
+                    </a>
+                    <a href="https://www.whatsapp.con/" target="_blank" style="color: #2ea552;">
+                        <i class="lab la-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="copy">
+        <p>&copy;2025 phone_Market - Projet en cours</p>
+    </div>
+</footer>
+
+
+    <script src="java.js"></script>
+</body>
+</html>
